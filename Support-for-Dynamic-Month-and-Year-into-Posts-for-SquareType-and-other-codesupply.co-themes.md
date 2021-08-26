@@ -5,8 +5,7 @@ Replace `template-parts/post-prev-next.php` file with this code in your child or
 [View code](https://gist.github.com/wpgaurav/7496697b26f72749a075b4987f71b7a7)
 
 
-``
-<?php
+`<?php
 /**
  * The template part for displaying post prev next section.
  *
@@ -56,5 +55,4 @@ if ( $prev_post || $next_post ) {
 		?>
 	</div>
 <?php
-}
-``
+}`
